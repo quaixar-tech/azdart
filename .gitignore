@@ -1,6 +1,47 @@
-# Ignore build outputs from performing a nix-build or `nix build` command
+# Nix build outputs
 result
 result-*
 
-# Ignore automatically generated direnv output
+# ISO build outputs
+build/
+*.iso
+*.iso.sha256
+
+# Nix
 .direnv
+.nix-profile
+.nix-defexpr
+.nix-channels
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.pdn
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Secrets / credentials
+*.key
+*.pem
+*.p12
+*.pfx
+*.gpg
+!assets/**/*.gpg
+.env
+.env.*
+credentials.json
+
+# VM disk images
+*.qcow2
+*.vmdk
+*.vdi
+*.vhd
+
+# Development environment
+dev/

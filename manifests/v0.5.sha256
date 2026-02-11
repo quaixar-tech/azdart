@@ -1,0 +1,3 @@
+system: PENDING — build ISO and record hash here
+flake-lock: PENDING — record flake.lock hash after release
+iso: PENDING — record ISO hash after build
