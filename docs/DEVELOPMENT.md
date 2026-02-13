@@ -2,7 +2,7 @@
 
 Guide for adding tools, modifying modules, building, generating the bootable ISO, and installing on SSD with LUKS2 encryption.
 
-**Current release:** Azureus v0.5.0-alpha
+**Current release:** Azureus v0.6.0-alpha
 
 ---
 
@@ -534,8 +534,8 @@ Two developers building the same `flake.lock` get **bit-for-bit identical packag
 | Exact nixpkgs commit | `flake.lock` node `nixpkgs_2` | Pinned hash (auto-generated) |
 | home-manager branch | `flake.nix` line 13 | `release-24.05` |
 | impermanence | `flake.nix` line 8 | Latest (pinned in lock) |
-| Azdart version string | `cli/azd` line 5 | `0.5.0` |
-| ISO filename | `iso/iso-config.nix` line 9 | `azdart-azureus-0.5.0-alpha.iso` |
+| Azdart version string | `cli/azd` line 5 | `0.6.0` |
+| ISO filename | `iso/iso-config.nix` line 9 | `azdart-azureus-0.6.0-alpha.iso` |
 
 ### Dependency Isolation
 
@@ -650,7 +650,7 @@ When releasing a new Azdart version, update these files:
 ```bash
 nix build .#iso
 ls -lh ./result/iso/
-# azdart-azureus-0.5.0-alpha.iso
+# azdart-azureus-0.6.0-alpha.iso
 ```
 
 ### Option B: With Docker (from Windows/Mac/Linux)
@@ -724,14 +724,14 @@ There are two installation methods: **automatic** (recommended) and **manual**.
 
 **Windows** with Rufus:
 1. Open Rufus
-2. Select the ISO `azdart-azureus-0.5.0-alpha.iso`
+2. Select the ISO `azdart-azureus-0.6.0-alpha.iso`
 3. Select the USB drive
 4. Partition scheme: GPT
 5. Click Start
 
 **Linux:**
 ```bash
-sudo dd if=./result/iso/azdart-azureus-0.5.0-alpha.iso of=/dev/sdX bs=4M status=progress
+sudo dd if=./result/iso/azdart-azureus-0.6.0-alpha.iso of=/dev/sdX bs=4M status=progress
 sync
 ```
 

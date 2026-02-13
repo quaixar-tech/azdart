@@ -2,7 +2,7 @@
 
 stdenv.mkDerivation rec {
   pname = "azd-cli";
-  version = "0.5.0-alpha";
+  version = "0.6.0-alpha";
 
   src = ./.;
 

@@ -2,7 +2,7 @@
 # Azdart CLI — Reproducible Forensic Infrastructure
 set -euo pipefail
 
-AZDART_VERSION="0.5.0-alpha"
+AZDART_VERSION="0.6.0-alpha"
 AZDART_LIB_DIR="$(dirname "$(readlink -f "$0")")/lib"
 EVIDENCE_BASE="/evidence"
 

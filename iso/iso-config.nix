@@ -6,10 +6,11 @@
   ];
 
   isoImage = {
-    isoName = lib.mkForce "azdart-azureus-0.5.0-alpha.iso";
+    isoName = lib.mkForce "azdart-azureus-0.6.0-alpha.iso";
     volumeID = lib.mkForce "AZDART";
     appendToMenuLabel = lib.mkForce " Azdart Forensic";
     splashImage = ../assets/wallpaper-login.png;
+    efiSplashImage = ../assets/wallpaper-login.png;
   };
 
   # --- Branding ---
@@ -17,10 +18,10 @@
     NAME="Azdart"
     ID=azdart
     ID_LIKE=nixos
-    VERSION="0.5.0-alpha"
-    VERSION_ID="0.5.0-alpha"
+    VERSION="0.6.0-alpha"
+    VERSION_ID="0.6.0-alpha"
     VERSION_CODENAME="azureus"
-    PRETTY_NAME="Azdart Azureus 0.5.0-alpha — Forensic Infrastructure"
+    PRETTY_NAME="Azdart Azureus 0.6.0-alpha — Forensic Infrastructure"
     HOME_URL="https://github.com/quaixar-tech/azdart"
     BUG_REPORT_URL="https://github.com/quaixar-tech/azdart/issues"
     BUILD_ID="nixos-24.05"
@@ -29,7 +30,7 @@
   environment.etc."issue".text = ''
 
     \e[1;36m╔═══════════════════════════════════════════════════╗
-    ║      \e[1;37mAzdart Azureus v0.5.0-alpha\e[1;36m                    ║
+    ║      \e[1;37mAzdart Azureus v0.6.0-alpha\e[1;36m                    ║
     ║    Forensic Reproducible Infrastructure           ║
     ║    \e[0;36m"Don't trust our word. Trust the math."\e[1;36m        ║
     ║                              \e[0;37mby Quaixar\e[1;36m         ║
@@ -58,8 +59,14 @@
   # LVM tools for the installer (azd setup install)
   environment.systemPackages = [ pkgs.lvm2 ];
 
+  users.users.nixos = {
+    isNormalUser = lib.mkForce false;
+    isSystemUser = lib.mkForce true;
+    group = lib.mkForce "nogroup";
+    createHome = lib.mkForce false;
+  };
+
   users.users.azd.shell = lib.mkForce pkgs.bash;
-  users.users.azd.description = lib.mkForce "Azdart Forensic Analyst";
 
   services.displayManager.autoLogin = {
     enable = lib.mkForce true;
@@ -86,7 +93,7 @@ DESKTOP
   services.getty.helpLine = lib.mkForce ''
 
     =====================================================
-      Azdart Azureus v0.5.0-alpha — Forensic Infrastructure
+      Azdart Azureus v0.6.0-alpha — Forensic Infrastructure
       "Don't trust our word. Trust the math."
 
       User: azd  |  Password: azd

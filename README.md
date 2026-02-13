@@ -5,7 +5,7 @@ Immutable, declarative, cryptographically verifiable.
 
 > *"Don't trust our word. Trust the math."*
 
-**Current release:** Azureus v0.5.0-alpha
+**Current release:** Azureus v0.6.0-alpha
 
 ---
 

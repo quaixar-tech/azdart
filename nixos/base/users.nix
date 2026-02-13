@@ -4,7 +4,6 @@
   users.users.azd = {
     isNormalUser = true;
     uid = 1000;
-    description = "Forensic Analyst";
     extraGroups = [ "wheel" "disk" "libvirtd" "audio" "video" "networkmanager" ];
     initialPassword = "azd";
     shell = pkgs.zsh;

@@ -309,8 +309,8 @@ setup_install() {
     NAME="Azdart"
     ID=azdart
     ID_LIKE=nixos
-    VERSION="0.5.0-alpha"
-    PRETTY_NAME="Azdart Azureus 0.5.0-alpha — Forensic Infrastructure"
+    VERSION="0.6.0-alpha"
+    PRETTY_NAME="Azdart Azureus 0.6.0-alpha — Forensic Infrastructure"
   '';
 
   system.stateVersion = "24.05";
